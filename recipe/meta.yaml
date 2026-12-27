@@ -3,7 +3,7 @@
 
 package:
   name: r-traits
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: badf7dadbf06192f86c951647d1ecf7173029245ff11a95abcf71815b5ce0b83
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
